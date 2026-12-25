@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>promopingou | Grupos de ofertas no WhatsApp</title>
+<meta name="description" content="Escolha seu grupo grátis de ofertas no WhatsApp: chá, tênis ou café.">
+<meta name="theme-color" content="#0C0B0A">
+<link rel="icon" href="cha/icone.png">
+<style>
+@font-face { font-family: Titulo; src: url(cha/titulo.woff2) format("woff2"); font-display: swap; }
+@font-face { font-family: Texto; src: url(cha/texto.woff2) format("woff2"); font-weight: 500; font-display: swap; }
+@font-face { font-family: Texto; src: url(cha/texto-negrito.woff2) format("woff2"); font-weight: 700; font-display: swap; }
+:root { color-scheme: dark; }
+* { box-sizing: border-box; margin: 0; }
+body { min-height: 100svh; display: flex; flex-direction: column; background: #0C0B0A; color: #F7F0E4; font: 500 1.125rem/1.5 Texto, system-ui, sans-serif; }
+h1, h2 { font-family: Titulo, Georgia, serif; font-weight: 400; line-height: 1.1; text-wrap: balance; }
+header { padding: 32px 24px 28px; }
+h1 { font-size: clamp(2.25rem, 9vw, 3.75rem); }
+header p { margin-top: 10px; max-width: 46ch; }
+main { flex: 1; display: grid; gap: 4px; }
+main a { position: relative; min-height: 200px; display: flex; flex-direction: column; justify-content: flex-end; padding: 24px; color: inherit; text-decoration: none; isolation: isolate; overflow: hidden; }
+main img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 62%; z-index: -2; }
+main a::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(transparent 10%, rgb(12 11 10 / .88) 85%); }
+main a:hover h2, main a:focus-visible h2 { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 6px; }
+main a:focus-visible { outline: 3px solid #F7F0E4; outline-offset: -6px; }
+h2 { font-size: 1.875rem; }
+footer { padding: 24px; font-size: .9375rem; }
+@media (min-width: 820px) {
+  header { padding: 48px; }
+  main { grid-template-columns: repeat(3, 1fr); }
+  main a { min-height: 480px; padding: 32px; }
+  footer { padding: 24px 48px; }
+}
+</style>
+</head>
+<body>
+<header>
+  <h1>A promo pingou no grupo.</h1>
+  <p>Escolha o seu e receba as ofertas no WhatsApp. É grátis, e você sai quando quiser.</p>
+</header>
+<main>
+  <a href="cha/"><img src="cha/capa.jpg" alt=""><h2>promo.chá</h2><p>Chá, matcha, bules e acessórios</p></a>
+  <a href="tenista/"><img src="tenista/capa.jpg" alt=""><h2>promo.tenista</h2><p>Raquetes, bolas, overgrips e roupas</p></a>
+  <a href="cafezinho/"><img src="cafezinho/capa.jpg" alt=""><h2>promo.cafezinho</h2><p>Café, cápsulas, cafeteiras e acessórios</p></a>
+</main>
+<footer>Os links dos grupos são de afiliado: podemos ganhar uma comissão pelas compras, sem custo extra para você.</footer>
+</body>
+</html>
