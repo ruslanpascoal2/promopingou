@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>promo.tenista | Grupo de ofertas para quem joga tênis no WhatsApp</title>
-<meta name="description" content="Receba no seu WhatsApp ofertas de raquetes, bolas, overgrips e roupas para jogar tênis.">
+<meta name="description" content="Ofertas de bolas, overgrips, raquetes e roupas, direto no seu WhatsApp.">
 <meta name="theme-color" content="#110906">
 <link rel="icon" href="icone.png">
 <link rel="preload" href="titulo.woff2" as="font" type="font/woff2" crossorigin>
@@ -29,12 +29,12 @@ h1 span { color: var(--acento); display: block; }
 .capa p { margin-top: 16px; max-width: 34ch; }
 .capa .selo { display: flex; align-items: center; gap: 12px; margin-top: 28px; max-width: none; font-weight: 700; font-size: clamp(1.125rem, 5vw, 1.5rem); line-height: 1.2; }
 .selo .zap { width: 40px; height: 40px; color: var(--zap); }
-.acao { margin-top: auto; }
+.acao { margin-top: 24px; }
 .botao { display: flex; align-items: center; justify-content: center; gap: 10px; padding: 18px 16px; border-radius: 14px; background: var(--zap); color: #0B2414; font-weight: 700; font-size: 1.1875rem; text-align: center; text-decoration: none; }
 .botao:hover { background: #4BE07F; }
 .zap { width: 28px; height: 28px; flex: none; }
 .botao:not([href]) { background: color-mix(in srgb, var(--creme) 22%, var(--fundo)); color: var(--creme); }
-.vantagens { list-style: none; padding: 0; margin: 24px 0 20px; display: grid; gap: 8px; font-weight: 700; line-height: 1.35; }
+.vantagens { list-style: none; padding: 0; margin: 24px 0 0; display: grid; gap: 8px; font-weight: 700; line-height: 1.35; }
 .vantagens li { display: flex; gap: 12px; }
 .vantagens svg { width: 24px; height: 24px; flex: none; color: var(--acento); }
 
@@ -43,7 +43,7 @@ h2 { font-size: clamp(1.9rem, 6vw, 2.75rem); line-height: 1.12; }
 .exemplo { display: grid; gap: 36px; margin-bottom: 80px; }
 .exemplo p { margin-top: 14px; max-width: 40ch; }
 .exemplo figure { justify-self: center; width: min(100%, 320px); }
-.exemplo img { display: block; width: 100%; height: auto; border: 8px solid #232826; border-radius: 32px; }
+.exemplo img { display: block; width: 100%; height: auto; border-radius: 18px; }
 .exemplo figcaption { margin-top: 12px; text-align: center; font-size: .9375rem; }
 .itens { list-style: none; padding: 0; margin-top: 32px; display: grid; gap: 40px; }
 .itens img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; object-position: 50% 85%; border-radius: 14px; }
@@ -55,6 +55,12 @@ footer { max-width: 1120px; margin: 0 auto; padding: 0 24px 48px; font-size: .93
 footer p + p { margin-top: 8px; }
 
 @media (max-width: 819px) and (max-height: 700px) {
+  .capa { padding: 18px 24px 20px; }
+  .capa .selo { margin-top: 18px; }
+  h1 { font-size: 2.25rem; margin-top: 12px; }
+  .capa p { margin-top: 12px; }
+  .acao { margin-top: 18px; }
+  .vantagens { margin-top: 18px; }
   .capa::after { background: linear-gradient(var(--fundo) 40%, color-mix(in srgb, var(--fundo) 75%, transparent) 66%, color-mix(in srgb, var(--fundo) 80%, transparent) 80%, color-mix(in srgb, var(--fundo) 90%, transparent)); }
 }
 @media (min-width: 820px) {
@@ -83,20 +89,30 @@ footer p + p { margin-top: 8px; }
   </div>
   <div class="texto">
     <p class="selo"><svg class="zap" viewBox="0 0 24 24" aria-hidden="true"><use href="#zap"/></svg>Grupo de ofertas no WhatsApp</p>
-    <h1>Game, set, <span>desconto.</span></h1>
-    <p>Receba no seu WhatsApp ofertas de raquetes, bolas, overgrips e roupas para jogar tênis.</p>
+    <h1>Economize todo mês <span>em bola e overgrip.</span></h1>
+    <p>Ofertas de bolas, overgrips, raquetes e roupas, direto no seu WhatsApp.</p>
   </div>
   <div class="acao">
+    <a class="botao" data-grupo><svg class="zap" viewBox="0 0 24 24" aria-hidden="true"><use href="#zap"/></svg>Entrar no grupo grátis</a>
     <ul class="vantagens">
       <li><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#certo"/></svg>Só ofertas, sem conversa</li>
       <li><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#certo"/></svg>Grátis, e você sai quando quiser</li>
       <li><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#certo"/></svg>Você compra direto na loja</li>
     </ul>
-    <a class="botao" data-grupo><svg class="zap" viewBox="0 0 24 24" aria-hidden="true"><use href="#zap"/></svg>Entrar no grupo grátis</a>
   </div>
 </header>
 
 <main>
+  <section class="exemplo">
+    <div>
+      <h2>É assim que chega no seu WhatsApp</h2>
+      <p>Foto do produto, preço antigo, preço com desconto e o link para comprar. Gostou, é só tocar.</p>
+    </div>
+    <figure>
+      <img src="oferta.jpg" alt="Oferta no grupo: pacote com 9 bolas Wilson Championship, de R$ 249,90 por R$ 166,15" width="578" height="794" loading="lazy">
+      <figcaption>Oferta enviada no grupo</figcaption>
+    </figure>
+  </section>
   <h2>O que aparece por lá</h2>
   <ul class="itens">
     <li><img src="item-1.jpg" alt="Bolas de tênis amarelas sobre uma raquete no saibro" width="800" height="1000" loading="lazy"><h3>Bolas e overgrips</h3><p>O que acaba rápido e você sempre repõe.</p></li>
