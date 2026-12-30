@@ -106,6 +106,7 @@ footer.rodape { padding-top: 32px; }
 <footer class="rodape">
   <p>Os links do grupo são de afiliado: podemos ganhar uma comissão pelas compras, sem custo extra para você.</p>
   <p>Ao entrar em um grupo do WhatsApp, seu número pode ficar visível para outros participantes.</p>
+  <p>Esta página usa o Pixel da Meta para medir visitas e toques no botão e melhorar os nossos anúncios. Dá para limitar isso nas <a href="https://accountscenter.facebook.com/ad_preferences">preferências de anúncios da Meta</a>.</p>
   <p><a href="https://www.instagram.com/promo.tenista/">Instagram @promo.tenista</a></p>
 </footer>
 
@@ -117,6 +118,12 @@ for (const botao of document.querySelectorAll('[data-grupo]')) {
   if (/^https:\/\/chat\.whatsapp\.com\/\w+/.test(GRUPO)) botao.href = GRUPO;
   else botao.textContent = 'O grupo abre em breve';
 }
+</script>
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '2565944957146529');
+fbq('track', 'PageView');
+for (const botao of document.querySelectorAll('[data-grupo][href]')) botao.addEventListener('click', () => fbq('track', 'Lead'));
 </script>
 </body>
 </html>
